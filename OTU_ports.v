@@ -20,7 +20,7 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module OTU2_ports # ( 
+module OTU_ports # ( 
   parameter PORT_NUM_OTU = 2,
   parameter PORT_NUM_ETH = 2
 )(  
